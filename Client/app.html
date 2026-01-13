@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Price Predictor</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+    <div class="glass-card">
+        <h1>🏠 Home Price Predictor</h1>
+        <p class="subtitle">Bangalore Real Estate AI</p>
+
+        <div class="field">
+            <label>Location</label>
+            <select id="location"></select>
+        </div>
+
+        <div class="field">
+            <label>Total Sqft</label>
+            <input type="number" id="sqft" placeholder="1000">
+        </div>
+
+        <div class="field">
+            <label>BHK</label>
+            <input type="number" id="bhk" placeholder="2">
+        </div>
+
+        <div class="field">
+            <label>Bathrooms</label>
+            <input type="number" id="bath" placeholder="2">
+        </div>
+
+        <button onclick="predictPrice()">Predict Price 🚀</button>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
